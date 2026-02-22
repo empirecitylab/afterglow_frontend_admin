@@ -1,0 +1,46 @@
+{
+  "name": "ag-frontend-admin",
+  "version": "1",
+  "author": "Anatoly Khilkevich",
+  "private": true,
+  "dependencies": {
+    "antd": "^6.3.0",
+    "axios": "^1.13.5",
+    "dayjs": "^1.11.19",
+    "jwt-decode": "^4.0.0",
+    "keycloak-js": "^26.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^5.3.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "dev": "REACT_APP_API_URL=http://localhost:3000 react-scripts start",
+    "build": "react-scripts build",
+    "build:obfuscated": "DISABLE_ESLINT_PLUGIN=true react-scripts build && javascript-obfuscator ./build/static/js --output ./build/static/js --compact true --control-flow-flattening false --string-array true --string-array-threshold 0.75 --string-array-encoding base64 --unicode-escape-sequence true --self-defending true",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
