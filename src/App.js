@@ -9,6 +9,7 @@ import Login from './pages/Login';
 import LoginLegacy from './pages/LoginLegacy';
 import Dashboard from './pages/Dashboard';
 import UserProfile from './pages/UserProfile';
+import AccessDenied from './pages/AccessDenied';
 import './App.css';
 
 const { Title, Text } = Typography;
@@ -71,6 +72,7 @@ const AppRoutes = () => {
     <Routes>
       <Route path="/login" element={<Login />} />
       <Route path="/login-legacy" element={<LoginLegacy />} />
+      <Route path="/access-denied" element={<AccessDenied />} />
       <Route
         path="/"
         element={<Navigate to="/dashboard" replace />}
